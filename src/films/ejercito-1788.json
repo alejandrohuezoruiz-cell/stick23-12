@@ -1,0 +1,685 @@
+{
+  "slug": "ejercito-1788",
+  "title": "El ejército que se atacó a sí mismo de noche (1788)",
+  "subtitle": "Batalla de Karánsebes · Fórmula Viral 8 Beats",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "emphasisWords": ["enemigo.", "«¡Turcos!»", "amigos.", "bala."],
+  "cast": {
+    "mister_stick": {
+      "skinTone": "#11131a",
+      "outfit": "austrian-1788",
+      "color": "#e9e3d5",
+      "hat": "shako-1788",
+      "badge": "1788"
+    },
+    "hussar": {
+      "skinTone": "#11131a",
+      "outfit": "hussar-1788",
+      "color": "#2655b8",
+      "hat": "hussar-busby"
+    },
+    "general": {
+      "skinTone": "#494d5c",
+      "outfit": "austrian-1788",
+      "color": "#c9322c",
+      "hat": "bicorne"
+    },
+    "sentry": {
+      "skinTone": "#363a47",
+      "outfit": "austrian-1788",
+      "color": "#2fb5a6",
+      "hat": "shako-1788"
+    },
+    "emperor": {
+      "skinTone": "#555a6b",
+      "outfit": "hussar-1788",
+      "color": "#f2b824",
+      "hat": "bicorne"
+    },
+    "ottoman": {
+      "skinTone": "#2b2f3b",
+      "outfit": "ottoman-1788",
+      "color": "#389c58",
+      "hat": "turban"
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "1. Gancho paradoja",
+      "t0": 0.0,
+      "t1": 2.2,
+      "narration": "En 1788, cien mil soldados perdieron una batalla brutal...",
+      "set": "camp1788",
+      "setOpts": { "variant": "artillery-chaos" },
+      "lighting": "fire-disaster",
+      "transitionIn": "cut",
+      "camera": { "move": "pushIn", "from": [0.2, 1.45, 4.1], "to": [0.0, 1.38, 3.2], "lookAt": [0, 1.15, 0], "lens": 38, "handheld": true },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.35, 0, 0.4],
+          "pose": "aim-musket",
+          "poses": [
+            { "at": 0.0, "pose": "march" },
+            { "at": 0.45, "pose": "aim-musket" }
+          ],
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] },
+            { "at": 1.1, "face": "squint", "brows": "angry", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        },
+        {
+          "id": "sentry",
+          "pos": [0.9, 0, -0.5],
+          "pose": "panic-run",
+          "cycle": "panic-run",
+          "moveTo": [1.3, 0, -0.5],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o" },
+            { "at": 1.0, "face": "wide", "brows": "angry", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "lightEvents": [{ "at": 0.9, "duration": 0.25, "type": "gunshot-flash", "pos": [0.4, 1.4, 0.4] }],
+      "fx": [{ "type": "embers", "count": 75 }, { "type": "impact-lines", "at": 0.9, "pos": [0.45, 1.25, 0.5] }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }, { "at": 0.9, "type": "cannon" }]
+    },
+    {
+      "id": "s02",
+      "beat": "1. Gancho paradoja",
+      "t0": 2.2,
+      "t1": 4.2,
+      "narration": "sin ver jamás a un solo enemigo.",
+      "set": "camp1788",
+      "setOpts": { "variant": "night-march" },
+      "lighting": "night-cell-moon",
+      "transitionIn": "flashCut",
+      "camera": { "move": "snapZoom", "from": [0, 1.35, 3.0], "to": [0, 1.35, 2.25], "lookAt": [0, 1.25, 0.2], "lens": 45 },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [0, 0, 0.2],
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 0.85, "pose": "shrug" }
+          ],
+          "heldProp": "lantern",
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line" },
+            { "at": 1.0, "face": "wide", "brows": "raised", "mouth": "o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 50 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    },
+    {
+      "id": "s03",
+      "beat": "2. Regla / Contexto",
+      "t0": 4.2,
+      "t1": 6.6,
+      "narration": "Eran el poderoso ejército de Austria marchando de noche.",
+      "set": "camp1788",
+      "setOpts": { "variant": "night-march" },
+      "lighting": "night-cell-moon",
+      "transitionIn": "cut",
+      "camera": { "move": "arcLeft", "from": [-0.3, 1.4, 4.2], "to": [0.3, 1.4, 3.8], "lookAt": [0, 1.15, -0.3], "lens": 34 },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.7, 0, 0.3],
+          "moveTo": [0.1, 0, 0.3],
+          "pose": "march",
+          "cycle": "march",
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line" },
+            { "at": 1.2, "face": "smug", "brows": "flat", "mouth": "smirk" }
+          ]
+        },
+        {
+          "id": "sentry",
+          "pos": [0.55, 0, -0.7],
+          "moveTo": [1.2, 0, -0.7],
+          "pose": "march",
+          "cycle": "march",
+          "faces": [{ "at": 0.0, "face": "dot", "brows": "flat", "mouth": "line" }]
+        }
+      ],
+      "fx": [{ "type": "smoke", "count": 45 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s04",
+      "beat": "2. Regla / Contexto",
+      "t0": 6.6,
+      "t1": 9.2,
+      "narration": "La orden del general era clara: silencio absoluto.",
+      "set": "commandTent",
+      "setOpts": {},
+      "lighting": "canteen-spotlight",
+      "transitionIn": "throughWindow",
+      "camera": { "move": "pushIn", "from": [0, 1.45, 3.1], "to": [0, 1.42, 2.45], "lookAt": [0, 1.2, 0], "lens": 44 },
+      "actors": [
+        {
+          "id": "general",
+          "pos": [-0.2, 0, -0.4],
+          "pose": "point",
+          "poses": [
+            { "at": 0.0, "pose": "arms-crossed" },
+            { "at": 0.9, "pose": "point" },
+            { "at": 1.7, "pose": "shout-with-fist-up" }
+          ],
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "angry", "mouth": "line", "extras": ["mustache"] },
+            { "at": 1.3, "face": "squint", "brows": "angry", "mouth": "open-shout", "extras": ["mustache"] }
+          ]
+        },
+        {
+          "id": "mister_stick",
+          "pos": [0.85, 0, 0.3],
+          "pose": "salute",
+          "poses": [
+            { "at": 0.0, "pose": "stand" },
+            { "at": 0.7, "pose": "salute" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "line" },
+            { "at": 1.2, "face": "side", "brows": "one-up", "mouth": "grimace" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 65 }],
+      "sfx": [{ "at": 0.1, "type": "thud" }]
+    },
+    {
+      "id": "s05",
+      "beat": "3. El Escéptico",
+      "t0": 9.2,
+      "t1": 11.8,
+      "narration": "Pero unos jinetes compraron un barril de aguardiente.",
+      "set": "camp1788",
+      "setOpts": { "variant": "barrel-brawl" },
+      "lighting": "fire-disaster",
+      "transitionIn": "wipeByForeground",
+      "camera": { "move": "arcRight", "from": [0.3, 1.35, 3.2], "to": [-0.2, 1.3, 2.75], "lookAt": [0.1, 1.0, 0.2], "lens": 42 },
+      "actors": [
+        {
+          "id": "hussar",
+          "pos": [-0.35, 0, 0.15],
+          "pose": "hand-on-hip",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 1.25, "pose": "wave" }
+          ],
+          "heldProp": "mug",
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk", "extras": ["mustache"] },
+            { "at": 1.2, "face": "happy", "brows": "raised", "mouth": "grin-teeth", "extras": ["mustache", "blush"] }
+          ]
+        },
+        {
+          "id": "mister_stick",
+          "pos": [0.85, 0, 0.1],
+          "pose": "arms-crossed",
+          "poses": [
+            { "at": 0.0, "pose": "arms-crossed" },
+            { "at": 1.4, "pose": "shrug" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line" },
+            { "at": 1.3, "face": "squint", "brows": "worried", "mouth": "grimace" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 50 }],
+      "sfx": [{ "at": 0.15, "type": "whoosh" }, { "at": 0.7, "type": "pop" }]
+    },
+    {
+      "id": "s06",
+      "beat": "3. El Escéptico",
+      "t0": 11.8,
+      "t1": 14.3,
+      "narration": "«Solo un trago, ¿qué podría pasar?»",
+      "set": "camp1788",
+      "setOpts": { "variant": "barrel-brawl" },
+      "lighting": "fire-disaster",
+      "transitionIn": "cut",
+      "camera": { "move": "snapZoom", "from": [-0.35, 1.38, 2.5], "to": [-0.35, 1.4, 2.05], "lookAt": [-0.35, 1.3, 0.15], "lens": 50 },
+      "actors": [
+        {
+          "id": "hussar",
+          "pos": [-0.35, 0, 0.15],
+          "pose": "drink",
+          "poses": [
+            { "at": 0.0, "pose": "drink" },
+            { "at": 1.35, "pose": "shrug" }
+          ],
+          "heldProp": "mug",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth", "extras": ["blush"] },
+            { "at": 1.1, "face": "smug", "brows": "one-up", "mouth": "smirk", "extras": ["blush"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 30 }],
+      "sfx": [{ "at": 0.3, "type": "sparkle" }]
+    },
+    {
+      "id": "s07",
+      "beat": "4. La Acción",
+      "t0": 14.3,
+      "t1": 17.2,
+      "narration": "Cuando la infantería exigió su parte, levantaron barricadas,",
+      "set": "camp1788",
+      "setOpts": { "variant": "barrel-brawl" },
+      "lighting": "fire-disaster",
+      "transitionIn": "cut",
+      "camera": { "move": "handheld", "from": [0.1, 1.35, 3.6], "to": [-0.2, 1.35, 3.1], "lookAt": [0, 1.1, 0.1], "lens": 38, "handheldAmp": 0.04 },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.65, 0, 0.3],
+          "pose": "shout-with-fist-up",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 1.1, "pose": "shout-with-fist-up" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "angry", "mouth": "open-shout" },
+            { "at": 1.4, "face": "dot", "brows": "angry", "mouth": "grimace" }
+          ]
+        },
+        {
+          "id": "hussar",
+          "pos": [0.7, 0, 0.2],
+          "pose": "point",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 0.9, "pose": "point" },
+            { "at": 1.9, "pose": "shout-with-fist-up" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "angry", "mouth": "open-shout", "extras": ["blush"] },
+            { "at": 1.4, "face": "wide", "brows": "angry", "mouth": "grimace", "extras": ["blush"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 70 }],
+      "sfx": [{ "at": 0.2, "type": "thud" }]
+    },
+    {
+      "id": "s08",
+      "beat": "4. La Acción",
+      "t0": 17.2,
+      "t1": 19.8,
+      "narration": "alguien disparó un tiro al aire y gritó: «¡Turcos!»",
+      "set": "camp1788",
+      "setOpts": { "variant": "barrel-brawl" },
+      "lighting": "fire-disaster",
+      "transitionIn": "flashCut",
+      "camera": { "move": "snapZoom", "from": [0, 1.25, 2.8], "to": [0, 1.38, 2.1], "lookAt": [0, 1.3, 0.2], "lens": 48, "handheld": true },
+      "actors": [
+        {
+          "id": "sentry",
+          "pos": [0, 0, 0.2],
+          "pose": "aim-musket",
+          "poses": [
+            { "at": 0.0, "pose": "aim-musket" },
+            { "at": 1.2, "pose": "shout-with-fist-up" }
+          ],
+          "heldProp": "musket",
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] },
+            { "at": 0.9, "face": "wide", "brows": "angry", "mouth": "open-shout", "extras": ["stress-lines"] }
+          ]
+        }
+      ],
+      "lightEvents": [{ "at": 0.55, "duration": 0.3, "type": "gunshot-flash", "pos": [0.2, 1.5, 0.3] }],
+      "fx": [{ "type": "impact-lines", "at": 0.55, "pos": [0.3, 1.55, 0.25] }, { "type": "embers", "count": 85 }],
+      "sfx": [{ "at": 0.55, "type": "musket" }, { "at": 1.3, "type": "alarm" }]
+    },
+    {
+      "id": "s09",
+      "beat": "5. Consecuencia rara",
+      "t0": 19.8,
+      "t1": 22.4,
+      "narration": "En la oscuridad total, todo el campamento estalló.",
+      "set": "camp1788",
+      "setOpts": { "variant": "artillery-chaos" },
+      "lighting": "fire-disaster",
+      "transitionIn": "redFlash",
+      "camera": { "move": "revealPullback", "from": [0, 1.5, 2.8], "to": [0.3, 2.0, 4.6], "lookAt": [0, 1.0, -0.4], "lens": 30, "handheld": true },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.8, 0, 0.2],
+          "moveTo": [-1.4, 0, 0.6],
+          "pose": "panic-run",
+          "cycle": "panic-run",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }]
+        },
+        {
+          "id": "hussar",
+          "pos": [0.7, 0, -0.3],
+          "moveTo": [1.4, 0, -0.1],
+          "pose": "panic-run",
+          "cycle": "panic-run",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o" }]
+        }
+      ],
+      "lightEvents": [{ "at": 0.4, "duration": 0.4, "type": "explosion-flare" }],
+      "fx": [{ "type": "embers", "count": 100 }, { "type": "smoke", "count": 70 }],
+      "sfx": [{ "at": 0.2, "type": "cannon" }]
+    },
+    {
+      "id": "s10",
+      "beat": "5. Consecuencia rara",
+      "t0": 22.4,
+      "t1": 25.0,
+      "narration": "Cañones rugiendo y regimientos enteros...",
+      "set": "camp1788",
+      "setOpts": { "variant": "artillery-chaos" },
+      "lighting": "fire-disaster",
+      "transitionIn": "cut",
+      "camera": { "move": "arcLeft", "from": [-0.35, 1.28, 3.45], "to": [0.1, 1.32, 2.95], "lookAt": [-0.25, 0.95, -0.45], "lens": 40, "handheld": true },
+      "actors": [
+        {
+          "id": "general",
+          "pos": [0.28, 0, 0.05],
+          "pose": "facepalm",
+          "poses": [
+            { "at": 0.0, "pose": "facepalm" },
+            { "at": 1.15, "pose": "shout-with-fist-up" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] },
+            { "at": 1.1, "face": "squint", "brows": "angry", "mouth": "open-shout", "extras": ["stress-lines"] }
+          ]
+        }
+      ],
+      "lightEvents": [{ "at": 0.7, "duration": 0.35, "type": "explosion-flare" }],
+      "fx": [{ "type": "embers", "count": 90 }, { "type": "impact-lines", "at": 0.7, "pos": [-0.6, 0.9, 0.2] }],
+      "sfx": [{ "at": 0.7, "type": "cannon" }]
+    },
+    {
+      "id": "s11",
+      "beat": "5. Consecuencia rara",
+      "t0": 25.0,
+      "t1": 27.6,
+      "narration": "disparando a ciegas contra sus propios amigos.",
+      "set": "camp1788",
+      "setOpts": { "variant": "night-march" },
+      "lighting": "fire-disaster",
+      "transitionIn": "flashCut",
+      "camera": { "move": "pushIn", "from": [0, 1.38, 3.6], "to": [0, 1.32, 2.85], "lookAt": [0, 1.15, 0], "lens": 40, "handheld": true },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.75, 0, 0.2],
+          "pose": "aim-musket",
+          "poses": [
+            { "at": 0.0, "pose": "aim-musket" },
+            { "at": 1.3, "pose": "point" }
+          ],
+          "heldProp": "musket",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "angry", "mouth": "grimace" },
+            { "at": 1.2, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        },
+        {
+          "id": "sentry",
+          "pos": [0.85, 0, 0.2],
+          "pose": "aim-musket",
+          "poses": [
+            { "at": 0.0, "pose": "shrug" },
+            { "at": 0.65, "pose": "aim-musket" }
+          ],
+          "heldProp": "musket",
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] },
+            { "at": 1.1, "face": "squint", "brows": "angry", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "lightEvents": [{ "at": 0.8, "duration": 0.25, "type": "gunshot-flash", "pos": [0, 1.3, 0.3] }],
+      "fx": [{ "type": "smoke", "count": 65 }],
+      "sfx": [{ "at": 0.8, "type": "musket" }]
+    },
+    {
+      "id": "s12",
+      "beat": "6. El Pivote",
+      "t0": 27.6,
+      "t1": 31.2,
+      "narration": "Pero ¿cómo se destruyó un ejército imperial por un simple barril?",
+      "set": "camp1788",
+      "setOpts": { "variant": "barrel-brawl" },
+      "lighting": "night-cell-moon",
+      "transitionIn": "dissolve",
+      "camera": { "move": "pushIn", "from": [0.1, 1.32, 2.95], "to": [-0.05, 1.28, 2.45], "lookAt": [-0.08, 1.05, 0.1], "lens": 42 },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.55, 0, 0.2],
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "arms-crossed" },
+            { "at": 1.1, "pose": "shrug" },
+            { "at": 2.3, "pose": "point" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line" },
+            { "at": 1.6, "face": "dot", "brows": "raised", "mouth": "o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 45 }],
+      "sfx": [{ "at": 0.2, "type": "whoosh" }]
+    },
+    {
+      "id": "s13",
+      "beat": "7. El Mecanismo",
+      "t0": 31.2,
+      "t1": 34.4,
+      "narration": "Verás: hablaban diez idiomas distintos.",
+      "set": "camp1788",
+      "setOpts": { "variant": "language-clash" },
+      "lighting": "fire-disaster",
+      "transitionIn": "dissolve",
+      "camera": { "move": "arcRight", "from": [-0.15, 1.42, 3.15], "to": [0.15, 1.4, 2.8], "lookAt": [0, 1.24, -0.35], "lens": 36 },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.52, 0, 0.15],
+          "pose": "point",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 1.5, "pose": "hand-on-hip" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "raised", "mouth": "talk-a" },
+            { "at": 1.5, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        },
+        {
+          "id": "hussar",
+          "pos": [0.52, 0, 0.15],
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "shrug" },
+            { "at": 1.6, "pose": "wave" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "o" },
+            { "at": 1.6, "face": "wide", "brows": "raised", "mouth": "open-shout" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 45 }],
+      "sfx": [{ "at": 0.15, "type": "pop" }]
+    },
+    {
+      "id": "s14",
+      "beat": "7. El Mecanismo",
+      "t0": 34.4,
+      "t1": 38.4,
+      "narration": "Cuando los oficiales gritaron «¡Halt!» en alemán, otros oyeron «¡Alá!» en turco.",
+      "set": "camp1788",
+      "setOpts": { "variant": "language-clash" },
+      "lighting": "fire-disaster",
+      "transitionIn": "cut",
+      "camera": { "move": "pushIn", "from": [0, 1.42, 3.0], "to": [0, 1.38, 2.65], "lookAt": [0, 1.24, -0.35], "lens": 36 },
+      "actors": [
+        {
+          "id": "general",
+          "pos": [-0.52, 0, 0.15],
+          "pose": "shout-with-fist-up",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 1.3, "pose": "shout-with-fist-up" }
+          ],
+          "speaking": true,
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "angry", "mouth": "open-shout", "extras": ["mustache"] },
+            { "at": 1.8, "face": "wide", "brows": "angry", "mouth": "open-shout", "extras": ["mustache", "stress-lines"] }
+          ]
+        },
+        {
+          "id": "sentry",
+          "pos": [0.52, 0, 0.15],
+          "pose": "facepalm",
+          "poses": [
+            { "at": 0.0, "pose": "shrug" },
+            { "at": 1.6, "pose": "facepalm" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] },
+            { "at": 2.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop", "stress-lines"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 55 }],
+      "sfx": [{ "at": 0.4, "type": "alarm" }]
+    },
+    {
+      "id": "s15",
+      "beat": "7. El Mecanismo",
+      "t0": 38.4,
+      "t1": 42.0,
+      "narration": "El pánico cruzó el puente y hasta el emperador cayó al río.",
+      "set": "camp1788",
+      "setOpts": { "variant": "bridge-panic" },
+      "lighting": "fire-disaster",
+      "transitionIn": "whipPan",
+      "camera": { "move": "craneUp", "from": [0.2, 1.1, 4.1], "to": [-0.2, 1.5, 3.4], "lookAt": [0, 0.85, -0.2], "lens": 34, "handheld": true },
+      "actors": [
+        {
+          "id": "emperor",
+          "pos": [0.1, 0.35, -0.1],
+          "moveTo": [0.65, -0.15, 0.3],
+          "pose": "sleep-float",
+          "cycle": "float",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }]
+        },
+        {
+          "id": "mister_stick",
+          "pos": [-0.85, 0.35, 0.3],
+          "pose": "panic-run",
+          "cycle": "panic-run",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o" }]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 70 }, { "type": "smoke", "count": 50 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }, { "at": 1.6, "type": "thud" }]
+    },
+    {
+      "id": "s16",
+      "beat": "8. El Remate",
+      "t0": 42.0,
+      "t1": 45.4,
+      "narration": "Dos días después llegaron los turcos reales...",
+      "set": "camp1788",
+      "setOpts": { "variant": "dawn-aftermath" },
+      "lighting": "exterior-sunny",
+      "transitionIn": "dissolve",
+      "camera": { "move": "arcLeft", "from": [0.3, 1.4, 3.6], "to": [-0.2, 1.4, 3.1], "lookAt": [0, 1.15, 0], "lens": 40 },
+      "actors": [
+        {
+          "id": "ottoman",
+          "pos": [0.0, 0, 0.2],
+          "pose": "hand-on-hip",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 1.5, "pose": "shrug" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line", "extras": ["mustache"] },
+            { "at": 1.5, "face": "dot", "brows": "raised", "mouth": "o", "extras": ["mustache"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "leaves", "count": 45 }],
+      "sfx": [{ "at": 0.2, "type": "whoosh" }]
+    },
+    {
+      "id": "s17",
+      "beat": "8. El Remate",
+      "t0": 45.4,
+      "t1": 50.0,
+      "narration": "y encontraron diez mil bajas sin haber disparado una sola bala.",
+      "set": "camp1788",
+      "setOpts": { "variant": "dawn-aftermath" },
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": { "move": "revealPullback", "from": [0, 1.35, 3.3], "to": [0, 1.85, 5.0], "lookAt": [0, 1.0, -0.5], "lens": 32 },
+      "actors": [
+        {
+          "id": "mister_stick",
+          "pos": [-0.85, 0, 0.3],
+          "pose": "facepalm",
+          "poses": [
+            { "at": 0.0, "pose": "arms-crossed" },
+            { "at": 1.8, "pose": "facepalm" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "worried", "mouth": "line" },
+            { "at": 1.8, "face": "squint", "brows": "worried", "mouth": "grimace" }
+          ]
+        },
+        {
+          "id": "ottoman",
+          "pos": [0.75, 0, 0.1],
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "shrug" },
+            { "at": 2.2, "pose": "wave" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "one-up", "mouth": "o", "extras": ["mustache"] },
+            { "at": 2.2, "face": "smug", "brows": "one-up", "mouth": "smirk", "extras": ["mustache"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "leaves", "count": 60 }],
+      "sfx": [{ "at": 0.2, "type": "pop" }, { "at": 3.5, "type": "sparkle" }]
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "slug": "ejercito-tanques-inflables",
+  "title": "El ejército falso de tanques inflables del Día D (1944)",
+  "subtitle": "Operación Fortitude · Mapa Gigante 180m · Motor v2.0",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "emphasisWords": [
+    "inflables.",
+    "Normandía,",
+    "cielo.",
+    "arena.",
+    "falso:",
+    "goma.",
+    "acero…",
+    "globo.",
+    "motores.",
+    "enemigo?",
+    "trampa…",
+    "equivocado.",
+    "libres…",
+    "aire."
+  ],
+  "cast": {
+    "aliado1": {
+      "skinTone": "#11131a",
+      "outfit": "hoodie-white",
+      "color": "#606e47",
+      "hat": "helmet-modern",
+      "badge": ""
+    },
+    "aliado2": {
+      "skinTone": "#11131a",
+      "outfit": "hoodie-white",
+      "color": "#737d52",
+      "hat": "cap-visor",
+      "badge": ""
+    },
+    "aleman1": {
+      "skinTone": "#11131a",
+      "outfit": "suit-modern",
+      "color": "#9aa0a8",
+      "hat": "helmet-modern",
+      "badge": ""
+    },
+    "comandanteAL": {
+      "skinTone": "#11131a",
+      "outfit": "suit-modern",
+      "color": "#5d646e",
+      "hat": "cap-visor",
+      "badge": ""
+    }
+  },
+  "shots": [
+    {
+      "id": "g01",
+      "beat": "1. Gancho paradoja",
+      "t0": 0.0,
+      "t1": 2.4,
+      "narration": "Un ejército entero ganó una batalla clave…",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [1.8, 0.22, 5.2],
+        "to": [0.9, 0.20, 3.8],
+        "lookAt": [0.0, 1.35, -0.5],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-2.2, 0, 2.2],
+          "pose": "salute",
+          "poses": [
+            { "at": 0.0, "pose": "stand" },
+            { "at": 0.9, "pose": "salute" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 45 }],
+      "sfx": [{ "at": 0.05, "type": "thud" }]
+    },
+    {
+      "id": "g02",
+      "beat": "1. Gancho paradoja",
+      "t0": 2.4,
+      "t1": 4.0,
+      "narration": "engañando al enemigo",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "snapZoom",
+        "exact": true,
+        "from": [3.2, 1.25, 6.2],
+        "to": [1.8, 0.95, 4.1],
+        "lookAt": [0.0, 1.0, 0.0],
+        "lens": 42
+      },
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-1.8, 0, 1.4],
+          "moveTo": [-0.85, 0, 0.9],
+          "pose": "march",
+          "cycle": "march",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [1.9, 0, 1.4],
+          "moveTo": [0.85, 0, 0.9],
+          "pose": "march",
+          "cycle": "march",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }]
+        }
+      ],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "g03",
+      "beat": "1. Gancho paradoja",
+      "t0": 4.0,
+      "t1": 5.5,
+      "narration": "con miles de tanques inflables.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [0.4, 0.25, 5.4],
+        "to": [0.2, 0.28, 4.9],
+        "lookAt": [0.0, 1.65, 0.0],
+        "lens": 38
+      },
+      "propAnims": [
+        {
+          "name": "inflatableTank1",
+          "from": [0, 0, 0],
+          "moveTo": [0, 1.15, 0],
+          "rotateTo": [0.08, 0.24, 0.14],
+          "bounce": { "amp": 0.42, "freq": 2.8 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-0.95, 0, 1.1],
+          "pose": "shout-with-fist-up",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [0.95, 0, 1.1],
+          "pose": "shout-with-fist-up",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "open-shout" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 35 }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    },
+    {
+      "id": "g04",
+      "beat": "2. Vigilancia del cielo",
+      "t0": 5.5,
+      "t1": 8.1,
+      "narration": "Los aliados querían invadir las playas de Normandía,",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "whipPan",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [10.0, 8.5, 76.0],
+        "to": [4.5, 6.2, 70.0],
+        "lookAt": [0.0, 1.2, 58.0],
+        "lens": 34
+      },
+      "propAnims": [
+        { "name": "oceanWaves", "from": [0, 0, 0], "moveTo": [0, 0, -2.5] },
+        { "name": "landingCraft1", "from": [-2.5, 0, 66.5], "moveTo": [-2.5, 0, 62.0] },
+        { "name": "landingCraft2", "from": [3.8, 0, 68.0], "moveTo": [3.8, 0, 63.8] }
+      ],
+      "actors": [],
+      "fx": [{ "type": "dust", "count": 25 }],
+      "sfx": [{ "at": 0.0, "type": "whoosh" }]
+    },
+    {
+      "id": "g05",
+      "beat": "2. Vigilancia del cielo",
+      "t0": 8.1,
+      "t1": 9.6,
+      "narration": "pero sus enemigos vigilaban",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "flyTo",
+      "camera": {
+        "move": "craneUp",
+        "exact": true,
+        "from": [44.5, 19.2, -17.5],
+        "to": [42.0, 20.5, -20.5],
+        "lookAt": [38.0, 18.0, -25.0],
+        "lens": 38
+      },
+      "propAnims": [
+        {
+          "name": "spyPlane",
+          "from": [38, 18, -25],
+          "moveTo": [35, 18.4, -22],
+          "spinWheels": { "axis": "z", "wheelMatch": "prop" }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aleman1",
+          "pos": [38.0, 18.2, -24.7],
+          "pose": "point",
+          "heldProp": "binoculars",
+          "faces": [{ "at": 0.0, "face": "squint", "brows": "angry", "mouth": "line" }]
+        }
+      ],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "g06",
+      "beat": "2. Vigilancia del cielo",
+      "t0": 9.6,
+      "t1": 11.0,
+      "narration": "desde el cielo.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "orbit",
+        "orbitAngle": 0.35,
+        "exact": true,
+        "from": [40.8, 19.2, -20.2],
+        "to": [39.6, 19.0, -21.2],
+        "lookAt": [38.0, 18.0, -25.0],
+        "lens": 46
+      },
+      "propAnims": [
+        {
+          "name": "spyPlane",
+          "from": [35, 18.4, -22],
+          "moveTo": [38, 18.2, -25],
+          "spinWheels": { "axis": "z", "wheelMatch": "prop" }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aleman1",
+          "pos": [38.0, 18.2, -24.7],
+          "pose": "hand-on-hip",
+          "heldProp": "binoculars",
+          "faces": [{ "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }]
+        }
+      ],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "g07",
+      "beat": "3. Peligro en la arena",
+      "t0": 11.0,
+      "t1": 13.0,
+      "narration": "Si descubrían dónde atacarían,",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "whipPan",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.045,
+        "exact": true,
+        "from": [-1.8, 1.4, 56.8],
+        "to": [-2.6, 1.15, 53.5],
+        "lookAt": [-4.2, 1.2, 49.0],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "aleman1",
+          "pos": [-5.2, 0, 50.8],
+          "pose": "point",
+          "faces": [{ "at": 0.0, "face": "squint", "brows": "angry", "mouth": "grimace" }]
+        }
+      ],
+      "fx": [{ "type": "embers", "count": 30 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }, { "at": 0.8, "type": "thud" }]
+    },
+    {
+      "id": "g08",
+      "beat": "3. Peligro en la arena",
+      "t0": 13.0,
+      "t1": 14.8,
+      "narration": "los esperarían con cañones",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "snapZoom",
+        "exact": true,
+        "from": [1.8, 1.1, 55.2],
+        "to": [2.8, 1.0, 52.8],
+        "lookAt": [4.2, 1.1, 49.4],
+        "lens": 50
+      },
+      "actors": [
+        {
+          "id": "aleman1",
+          "pos": [5.4, 0, 50.6],
+          "pose": "shout-with-fist-up",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "angry", "mouth": "open-shout" }]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.6, "pos": [4.2, 1.2, 51.0] }],
+      "sfx": [{ "at": 0.6, "type": "cannon" }]
+    },
+    {
+      "id": "g09",
+      "beat": "3. Peligro en la arena",
+      "t0": 14.8,
+      "t1": 16.5,
+      "narration": "listos en la arena.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [-3.0, 1.25, 63.2],
+        "to": [-3.4, 1.28, 62.1],
+        "lookAt": [-4.0, 1.1, 59.5],
+        "lens": 48
+      },
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-4.0, 0, 59.5],
+          "pose": "facepalm",
+          "poses": [
+            { "at": 0.0, "pose": "stand" },
+            { "at": 0.7, "pose": "facepalm" }
+          ],
+          "heldProp": "clipboard",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "sfx": [{ "at": 0.15, "type": "pop" }]
+    },
+    {
+      "id": "g10",
+      "beat": "4. Ejército falso de goma",
+      "t0": 16.5,
+      "t1": 19.0,
+      "narration": "Así que armaron un ejército falso:",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "whipPan",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [-14.0, 4.2, 10.5],
+        "to": [-6.5, 2.8, 5.2],
+        "lookAt": [-4.5, 1.1, -2.5],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-3.2, 0, -0.4],
+          "pose": "point",
+          "faces": [{ "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [-6.8, 0, -1.2],
+          "pose": "wave",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        }
+      ],
+      "sfx": [{ "at": 0.0, "type": "whoosh" }]
+    },
+    {
+      "id": "g11",
+      "beat": "4. Ejército falso de goma",
+      "t0": 19.0,
+      "t1": 21.8,
+      "narration": "aviones de madera y tanques inflables",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "arcLeft",
+        "exact": true,
+        "from": [-0.5, 1.5, 4.2],
+        "to": [-1.8, 1.4, 3.6],
+        "lookAt": [-4.5, 1.0, -2.5],
+        "lens": 38
+      },
+      "propAnims": [
+        {
+          "name": "inflatableTank2",
+          "scaleFrom": [0.22, 0.14, 0.22],
+          "scaleTo": [1.0, 1.0, 1.0],
+          "bounce": { "amp": 0.18, "freq": 3.2 }
+        },
+        {
+          "name": "airPump1",
+          "bounce": { "amp": 0.14, "freq": 5.5 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-2.0, 0, -1.0],
+          "pose": "march",
+          "cycle": "march",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [-3.0, 0, -1.0],
+          "pose": "point",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 40 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }, { "at": 1.2, "type": "sparkle" }]
+    },
+    {
+      "id": "g12",
+      "beat": "4. Ejército falso de goma",
+      "t0": 21.8,
+      "t1": 24.0,
+      "narration": "de goma.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.05,
+        "exact": true,
+        "from": [-1.2, 1.15, 2.8],
+        "to": [-2.0, 1.25, 2.4],
+        "lookAt": [-4.8, 1.4, -2.8],
+        "lens": 42
+      },
+      "propAnims": [
+        {
+          "name": "inflatableTank2",
+          "from": [-4.8, 0, -2.8],
+          "moveTo": [-4.8, 0.9, -2.8],
+          "rotateTo": [0.22, 0.65, -0.35],
+          "exploded": true,
+          "explodeAmount": 0.42,
+          "bounce": { "amp": 0.55, "freq": 3.8 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aliado2",
+          "pos": [-2.6, 0, -0.8],
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 0.6, "pose": "facepalm" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.2, "pos": [-4.8, 1.2, -2.8] }],
+      "sfx": [{ "at": 0.1, "type": "pop" }, { "at": 0.4, "type": "whoosh" }]
+    },
+    {
+      "id": "g13",
+      "beat": "5. Rayos X y peso de globo",
+      "t0": 24.0,
+      "t1": 26.8,
+      "narration": "Desde arriba parecían monstruos de acero…",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "flyTo",
+      "camera": {
+        "move": "orbit",
+        "orbitAngle": 0.28,
+        "exact": true,
+        "from": [12.0, 25.0, 22.0],
+        "to": [6.0, 24.0, 18.0],
+        "lookAt": [0.0, 0.8, -3.5],
+        "lens": 34
+      },
+      "actors": [],
+      "fx": [{ "type": "dust", "count": 20 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "g14",
+      "beat": "5. Rayos X y peso de globo",
+      "t0": 26.8,
+      "t1": 29.4,
+      "narration": "pero cuatro hombres levantaban",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "whipPan",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [2.2, 0.18, 4.4],
+        "to": [1.5, 0.18, 3.6],
+        "lookAt": [0.0, 0.95, 0.0],
+        "lens": 42
+      },
+      "propAnims": [
+        {
+          "name": "inflatableTank1",
+          "from": [0, 0, 0],
+          "moveTo": [0, 0.52, 0],
+          "xray": true,
+          "bounce": { "amp": 0.12, "freq": 2.4 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-1.05, 0, 1.35],
+          "pose": "shout-with-fist-up",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [1.05, 0, 1.35],
+          "pose": "shout-with-fist-up",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 45 }],
+      "sfx": [{ "at": 0.0, "type": "whoosh" }, { "at": 0.35, "type": "sparkle" }]
+    },
+    {
+      "id": "g15",
+      "beat": "5. Rayos X y peso de globo",
+      "t0": 29.4,
+      "t1": 31.5,
+      "narration": "un tanque como globo.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [1.4, 0.20, 6.2],
+        "to": [-2.2, 0.20, 6.0],
+        "lookAt": [-1.2, 1.0, 2.2],
+        "lens": 38
+      },
+      "propAnims": [
+        {
+          "name": "inflatableTank1",
+          "from": [0.8, 0.58, 2.2],
+          "moveTo": [-2.8, 0.65, 2.2],
+          "xray": true,
+          "bounce": { "amp": 0.16, "freq": 2.6 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-0.2, 0, 3.3],
+          "moveTo": [-3.8, 0, 3.3],
+          "pose": "march",
+          "cycle": "march",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [1.8, 0, 3.3],
+          "moveTo": [-1.8, 0, 3.3],
+          "pose": "march",
+          "cycle": "march",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }]
+        }
+      ],
+      "sfx": [{ "at": 0.2, "type": "pop" }]
+    },
+    {
+      "id": "g16",
+      "beat": "6. Bocinas falsas y pivote",
+      "t0": 31.5,
+      "t1": 34.4,
+      "narration": "Hasta ponían bocinas con ruidos falsos de motores.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "macro",
+        "exact": true,
+        "handheld": true,
+        "handheldAmp": 0.04,
+        "from": [4.2, 2.35, 3.9],
+        "to": [4.8, 2.32, 3.45],
+        "lookAt": [6.5, 2.25, 2.2],
+        "lens": 62
+      },
+      "propAnims": [
+        {
+          "name": "soundTruck",
+          "bounce": { "amp": 0.09, "freq": 8.0 }
+        }
+      ],
+      "actors": [
+        {
+          "id": "aliado2",
+          "pos": [6.8, 0, 4.4],
+          "pose": "shout-with-fist-up",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "open-shout" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 55 }],
+      "sfx": [{ "at": 0.1, "type": "alarm" }, { "at": 1.1, "type": "thud" }]
+    },
+    {
+      "id": "g17",
+      "beat": "6. Bocinas falsas y pivote",
+      "t0": 34.4,
+      "t1": 37.0,
+      "narration": "¿De verdad cayó el enemigo?",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "flashCut",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [40.2, 18.8, -20.8],
+        "to": [39.3, 18.6, -21.9],
+        "lookAt": [38.0, 18.2, -24.7],
+        "lens": 52
+      },
+      "propAnims": [
+        { "name": "spyPlane", "spinWheels": { "axis": "z", "wheelMatch": "prop" } }
+      ],
+      "actors": [
+        {
+          "id": "aleman1",
+          "pos": [38.0, 18.2, -24.7],
+          "pose": "hand-on-hip",
+          "heldProp": "binoculars",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "one-up", "mouth": "line" },
+            { "at": 1.0, "face": "wide", "brows": "raised", "mouth": "o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "impact-lines", "at": 0.05, "pos": [38.0, 18.2, -24.7] }],
+      "sfx": [{ "at": 0.02, "type": "pop" }, { "at": 0.8, "type": "whoosh" }]
+    },
+    {
+      "id": "g18",
+      "beat": "7. Cae la trampa",
+      "t0": 37.0,
+      "t1": 40.4,
+      "narration": "Los aviones espías cayeron en la trampa…",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "control-room-blue",
+      "transitionIn": "flyTo",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [-41.2, 1.95, -28.6],
+        "to": [-41.6, 2.05, -29.8],
+        "lookAt": [-42.0, 2.1, -34.5],
+        "lens": 38
+      },
+      "screenReveal": {
+        "targetMesh": "screen_target",
+        "set": "ghostArmyWorld",
+        "setOpts": {},
+        "lighting": "exterior-sunny",
+        "camera": {
+          "move": "pushIn",
+          "exact": true,
+          "from": [2.2, 6.5, 11.5],
+          "to": [0.8, 5.2, 9.5],
+          "lookAt": [0.0, 1.0, -2.0],
+          "lens": 36
+        }
+      },
+      "actors": [
+        {
+          "id": "comandanteAL",
+          "pos": [-40.4, 0, -32.2],
+          "pose": "point",
+          "poses": [
+            { "at": 0.0, "pose": "point" },
+            { "at": 1.4, "pose": "shout-with-fist-up" }
+          ],
+          "facing": -1,
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "angry", "mouth": "open-shout" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 30 }],
+      "sfx": [{ "at": 0.05, "type": "alarm" }]
+    },
+    {
+      "id": "g19",
+      "beat": "7. Cae la trampa",
+      "t0": 40.4,
+      "t1": 43.8,
+      "narration": "y mandaron sus tanques reales",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "whipPan",
+      "camera": {
+        "move": "arcRight",
+        "exact": true,
+        "from": [-37.0, 2.4, -15.5],
+        "to": [-46.5, 2.1, -16.8],
+        "lookAt": [-46.0, 1.1, -24.5],
+        "lens": 36
+      },
+      "propAnims": [
+        {
+          "name": "panzerTank",
+          "from": [-42, 0, -24.5],
+          "moveTo": [-56, 0, -24.5],
+          "spinWheels": { "radius": 0.32, "axis": "x" }
+        },
+        {
+          "name": "panzerTank2",
+          "from": [-35.5, 0, -24.5],
+          "moveTo": [-49.5, 0, -24.5],
+          "spinWheels": { "radius": 0.32, "axis": "x" }
+        },
+        {
+          "name": "panzerTank3",
+          "from": [-29.0, 0, -24.5],
+          "moveTo": [-43.0, 0, -24.5],
+          "spinWheels": { "radius": 0.32, "axis": "x" }
+        }
+      ],
+      "actors": [
+        {
+          "id": "comandanteAL",
+          "pos": [-42.0, 0, -20.5],
+          "pose": "point",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "squint", "brows": "angry", "mouth": "open-shout" }]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 65 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }, { "at": 0.8, "type": "thud" }]
+    },
+    {
+      "id": "g20",
+      "beat": "7. Cae la trampa",
+      "t0": 43.8,
+      "t1": 47.5,
+      "narration": "al lugar equivocado.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "exterior-sunny",
+      "transitionIn": "cut",
+      "camera": {
+        "move": "pushIn",
+        "exact": true,
+        "from": [-41.5, 0.36, -21.2],
+        "to": [-48.0, 0.34, -21.2],
+        "lookAt": [-60.0, 1.0, -24.5],
+        "lens": 38
+      },
+      "propAnims": [
+        {
+          "name": "panzerTank",
+          "from": [-52, 0, -24.5],
+          "moveTo": [-68, 0, -24.5],
+          "spinWheels": { "radius": 0.32, "axis": "x" }
+        },
+        {
+          "name": "panzerTank2",
+          "from": [-45.5, 0, -24.5],
+          "moveTo": [-61.5, 0, -24.5],
+          "spinWheels": { "radius": 0.32, "axis": "x" }
+        }
+      ],
+      "actors": [],
+      "fx": [{ "type": "embers", "count": 40 }],
+      "sfx": [{ "at": 0.2, "type": "thud" }]
+    },
+    {
+      "id": "g21",
+      "beat": "8. Desembarco libre al atardecer",
+      "t0": 47.5,
+      "t1": 50.6,
+      "narration": "Así invadieron Normandía casi libres…",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "vault-gold",
+      "transitionIn": "whipPan",
+      "camera": {
+        "move": "arcLeft",
+        "exact": true,
+        "from": [3.2, 1.65, 66.2],
+        "to": [1.4, 1.45, 64.5],
+        "lookAt": [0.0, 1.25, 59.5],
+        "lens": 38
+      },
+      "propAnims": [
+        { "name": "landingCraft1", "from": [-2.5, 0, 62.5], "moveTo": [-2.5, 0, 60.5] },
+        { "name": "oceanWaves", "from": [0, 0, -1.5], "moveTo": [0, 0, 0.5] }
+      ],
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-0.8, 0, 59.5],
+          "pose": "shout-with-fist-up",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [1.1, 0, 59.2],
+          "pose": "wave",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 55 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }, { "at": 0.6, "type": "sparkle" }]
+    },
+    {
+      "id": "g22",
+      "beat": "8. Desembarco libre al atardecer",
+      "t0": 50.6,
+      "t1": 53.5,
+      "narration": "salvados por un ejército hecho de puro aire.",
+      "set": "ghostArmyWorld",
+      "setOpts": {},
+      "lighting": "vault-gold",
+      "transitionIn": "flyTo",
+      "camera": {
+        "move": "revealPullback",
+        "exact": true,
+        "from": [0.0, 4.2, 66.5],
+        "to": [2.5, 19.5, 58.0],
+        "lookAt": [0.0, 1.5, 0.0],
+        "lens": 34
+      },
+      "propAnims": [
+        { "name": "inflatableTank1", "bounce": { "amp": 0.25, "freq": 1.6 } },
+        { "name": "inflatableTank2", "bounce": { "amp": 0.22, "freq": 1.9 } },
+        { "name": "inflatableTank3", "bounce": { "amp": 0.2, "freq": 1.4 } }
+      ],
+      "actors": [
+        {
+          "id": "aliado1",
+          "pos": [-0.8, 0, 59.5],
+          "pose": "wave",
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        },
+        {
+          "id": "aliado2",
+          "pos": [1.1, 0, 59.2],
+          "pose": "shout-with-fist-up",
+          "facing": -1,
+          "faces": [{ "at": 0.0, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 40 }],
+      "sfx": [{ "at": 0.1, "type": "sparkle" }]
+    }
+  ]
+}

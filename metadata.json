@@ -1,0 +1,6 @@
+{
+  "name": "Mister Stick Studio",
+  "description": "Motor de animación 3D/2D determinista 9:16 (1080x1920, 30 fps) para cortos virales con personajes de tinta plana en dioramas 3D pintados a mano.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

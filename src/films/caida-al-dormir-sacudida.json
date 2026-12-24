@@ -1,0 +1,867 @@
+{
+  "slug": "caida-al-dormir-sacudida",
+  "title": "¿Por qué sientes que te caes al vacío al dormir? (Sacudida Hípnica)",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "emphasisWords": [
+    "durmiendo",
+    "caes",
+    "vacío",
+    "golpe",
+    "brinco",
+    "enorme",
+    "espantado",
+    "corazón",
+    "mil",
+    "susto",
+    "mundo",
+    "soñando",
+    "músculos",
+    "relajan",
+    "rápido",
+    "cerebro",
+    "onda",
+    "chispazo",
+    "piernas",
+    "salvarte",
+    "resorte",
+    "árboles",
+    "rama",
+    "café",
+    "estrés",
+    "celular",
+    "noche",
+    "cuidarte",
+    "sí",
+    "no"
+  ],
+  "cast": {
+    "dormilon": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "hoodie-white",
+      "color": "#7ec0f2",
+      "hat": "santa-hat",
+      "badge": ""
+    },
+    "ancestro": {
+      "H": 0.36,
+      "skinTone": "#11131a",
+      "outfit": "plain",
+      "color": "#c97d3c",
+      "hat": "none",
+      "badge": ""
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "beat": "P1 Gancho · Cama",
+      "t0": 0.0,
+      "t1": 2.0,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "¿Te ha pasado que ya",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 2.35, 4.15],
+        "to": [0.05, 2.15, 3.65],
+        "lookAt": [-0.35, 1.45, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [0.28, 1.08, -1.02],
+          "facing": 1,
+          "rotZ": 1.44,
+          "pose": "sleep-float",
+          "faces": [
+            { "at": 0.0, "face": "sleep", "brows": "flat", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s02",
+      "beat": "P1 Gancho · Ventana",
+      "t0": 2.0,
+      "t1": 3.6,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "throughWindow",
+      "narration": "te vas durmiendo…",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.25, 2.45, 3.95],
+        "to": [-0.35, 2.05, 3.45],
+        "lookAt": [-0.38, 1.42, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [0.28, 1.08, -1.02],
+          "facing": 1,
+          "rotZ": 1.44,
+          "rotZTo": 1.56,
+          "pose": "sleep-float",
+          "faces": [
+            { "at": 0.0, "face": "sleep", "brows": "worried", "mouth": "o" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 36 }],
+      "sfx": []
+    },
+    {
+      "id": "s03",
+      "beat": "P1 Gancho · Caída",
+      "t0": 3.6,
+      "t1": 6.5,
+      "set": "dreamVoid",
+      "lighting": "dream-void-sapphire",
+      "transitionIn": "whipPan",
+      "narration": "y sientes que te caes al vacío de golpe?",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.045,
+        "from": [0.0, 1.35, 5.2],
+        "to": [0.0, 1.05, 4.6],
+        "lookAt": [0.0, 0.92, 0.0],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [0.0, 0.72, 0.0],
+          "moveTo": [0.0, 0.48, 0.0],
+          "facing": 1,
+          "rotZ": 0.25,
+          "spinRate": 3.6,
+          "pose": "panic-run",
+          "cycle": "panic-run",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 42 }],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "s04",
+      "beat": "P2 Brinco · Salto",
+      "t0": 6.5,
+      "t1": 8.7,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "whipPan",
+      "narration": "Das un brinco enorme en la cama,",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.04,
+        "from": [0.4, 2.25, 4.65],
+        "to": [0.1, 2.15, 4.15],
+        "lookAt": [-0.42, 1.85, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "moveTo": [-0.45, 1.18, -1.05],
+          "jumpArc": 0.45,
+          "facing": 1,
+          "stretch": 1.24,
+          "stretchTo": 1.06,
+          "pose": "shout-with-fist-up",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "feathers", "count": 64, "pos": [-0.45, 1.55, -0.85] },
+        { "type": "impact-lines", "at": 0.06, "duration": 0.38, "scale": 1.35, "pos": [-0.45, 1.85, -0.6] }
+      ],
+      "sfx": [{ "at": 0.05, "type": "thud" }]
+    },
+    {
+      "id": "s05",
+      "beat": "P2 Brinco · Susto",
+      "t0": 8.7,
+      "t1": 10.7,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "abres los ojos espantado…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.05, 2.15, 4.25],
+        "to": [-0.15, 2.08, 3.75],
+        "lookAt": [-0.45, 1.78, -1.05],
+        "lens": 38
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 1.05, -1.05],
+          "moveTo": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "squash": 0.84,
+          "squashTo": 1.0,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "o", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "feathers", "count": 32, "pos": [-0.45, 1.65, -0.85] }],
+      "sfx": [{ "at": 0.05, "type": "pop" }]
+    },
+    {
+      "id": "s06",
+      "beat": "P2 Brinco · Corazón",
+      "t0": 10.7,
+      "t1": 13.0,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "y el corazón te late a mil.",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.022,
+        "from": [0.15, 2.12, 4.05],
+        "to": [-0.05, 2.08, 3.65],
+        "lookAt": [-0.32, 1.78, -0.95],
+        "lens": 38
+      },
+      "props": [
+        {
+          "name": "cartoon_heart",
+          "visible": true
+        }
+      ],
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "peek-from-behind",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "grimace", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 26 }],
+      "sfx": [{ "at": 0.1, "type": "thud" }]
+    },
+    {
+      "id": "s07",
+      "beat": "P3 No sueñas · Cuarto",
+      "t0": 13.0,
+      "t1": 16.2,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "dissolve",
+      "narration": "Este susto tan raro lo vive",
+      "camera": {
+        "move": "revealPullback",
+        "from": [-0.2, 2.15, 3.85],
+        "to": [0.25, 2.35, 4.45],
+        "lookAt": [-0.32, 1.72, -1.15],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 1.4, "pose": "shrug" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line" },
+            { "at": 1.6, "face": "dot", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 32 }],
+      "sfx": []
+    },
+    {
+      "id": "s08",
+      "beat": "P3 No sueñas · Vecinos",
+      "t0": 16.2,
+      "t1": 19.5,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "whipPan",
+      "narration": "casi todo el mundo… pero en verdad no estás soñando.",
+      "camera": {
+        "move": "arcRight",
+        "from": [26.8, 5.8, 10.6],
+        "to": [28.6, 5.0, 9.6],
+        "lookAt": [28.0, 4.4, -0.6],
+        "lens": 36
+      },
+      "actors": [],
+      "fx": [{ "type": "sparkles", "count": 22 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s09",
+      "beat": "P4 Rayos X · Relaja",
+      "t0": 19.5,
+      "t1": 22.8,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "whipPan",
+      "narration": "Cuando te duermes, tus músculos se relajan tan rápido…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.35, 2.25, 4.25],
+        "to": [0.05, 2.08, 3.75],
+        "lookAt": [-0.35, 1.48, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [0.28, 1.08, -1.02],
+          "facing": 1,
+          "rotZ": 0.35,
+          "rotZTo": 1.44,
+          "pose": "sleep-float",
+          "faces": [
+            { "at": 0.0, "face": "sleep", "brows": "flat", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 30 }],
+      "sfx": []
+    },
+    {
+      "id": "s10",
+      "beat": "P4 Rayos X · Cerebro",
+      "t0": 22.8,
+      "t1": 25.8,
+      "set": "sleepBedroom",
+      "lighting": "phone-glow-night",
+      "transitionIn": "flashCut",
+      "narration": "que tu cerebro se saca de onda",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.1, 2.15, 4.45],
+        "to": [-0.1, 2.08, 3.95],
+        "lookAt": [-0.42, 1.78, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "xray": true,
+          "brainAlert": false,
+          "xrayPulse": false,
+          "pose": "stand",
+          "faces": [{ "at": 0.0, "face": "sleep", "brows": "flat", "mouth": "line" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 48 }],
+      "sfx": [{ "at": 0.08, "type": "sparkle" }]
+    },
+    {
+      "id": "s11",
+      "beat": "P4 Rayos X · Alerta",
+      "t0": 25.8,
+      "t1": 28.5,
+      "set": "sleepBedroom",
+      "lighting": "phone-glow-night",
+      "transitionIn": "redFlash",
+      "narration": "y cree que te caes.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.12, 2.28, 4.65],
+        "to": [-0.08, 2.22, 4.2],
+        "lookAt": [-0.36, 1.98, -1.05],
+        "lens": 36
+      },
+      "props": [
+        { "name": "alert_bubble", "visible": true }
+      ],
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 2.4 }
+      ],
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "xray": true,
+          "brainAlert": true,
+          "xrayPulse": false,
+          "pose": "shrug",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 56 }],
+      "sfx": [{ "at": 0.0, "type": "alarm" }]
+    },
+    {
+      "id": "s12",
+      "beat": "P5 Chispa · Columna",
+      "t0": 28.5,
+      "t1": 31.2,
+      "set": "sleepBedroom",
+      "lighting": "phone-glow-night",
+      "transitionIn": "cut",
+      "narration": "De volada manda un chispazo",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.15, 2.22, 4.45],
+        "to": [-0.05, 2.08, 4.05],
+        "lookAt": [-0.42, 1.78, -1.05],
+        "lens": 36
+      },
+      "lightEvents": [
+        { "type": "alarm-red", "at": 0.0, "duration": 0.85 }
+      ],
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "xray": true,
+          "brainAlert": true,
+          "xrayPulse": true,
+          "pose": "stand",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "angry", "mouth": "open-shout" }]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 82 }],
+      "sfx": [{ "at": 0.05, "type": "sparkle" }]
+    },
+    {
+      "id": "s13",
+      "beat": "P5 Chispa · Piernas",
+      "t0": 31.2,
+      "t1": 33.8,
+      "set": "sleepBedroom",
+      "lighting": "phone-glow-night",
+      "transitionIn": "followObject",
+      "narration": "a tus piernas para salvarte…",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.032,
+        "from": [0.05, 2.08, 4.45],
+        "to": [-0.15, 1.95, 3.95],
+        "lookAt": [-0.42, 1.65, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "xray": true,
+          "brainAlert": true,
+          "xrayPulse": true,
+          "pose": "march",
+          "cycle": "panic-run",
+          "faces": [{ "at": 0.0, "face": "wide", "brows": "raised", "mouth": "o" }]
+        }
+      ],
+      "fx": [
+        { "type": "sparkles", "count": 90 },
+        { "type": "impact-lines", "at": 0.45, "duration": 0.4, "scale": 1.35, "pos": [-0.45, 1.35, -0.6] }
+      ],
+      "sfx": [{ "at": 0.2, "type": "sparkle" }]
+    },
+    {
+      "id": "s14",
+      "beat": "P5 Chispa · Resorte",
+      "t0": 33.8,
+      "t1": 36.5,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "flashCut",
+      "narration": "¡y por eso brincas como resorte!",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.045,
+        "from": [0.38, 2.25, 4.65],
+        "to": [0.08, 2.18, 4.18],
+        "lookAt": [-0.42, 1.88, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "moveTo": [-0.45, 1.05, -1.05],
+          "jumpArc": 0.5,
+          "facing": 1,
+          "stretch": 1.22,
+          "stretchTo": 1.0,
+          "pose": "panic-run",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "raised", "mouth": "open-shout", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "feathers", "count": 72, "pos": [-0.45, 1.55, -0.85] },
+        { "type": "impact-lines", "at": 0.06, "duration": 0.4, "scale": 1.4, "pos": [-0.45, 1.9, -0.5] }
+      ],
+      "sfx": [{ "at": 0.05, "type": "thud" }]
+    },
+    {
+      "id": "s15",
+      "beat": "P6 Origen · Duda",
+      "t0": 36.5,
+      "t1": 38.8,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "¿Y por qué hace eso el cerebro?",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.1, 2.15, 4.25],
+        "to": [-0.1, 2.08, 3.85],
+        "lookAt": [-0.42, 1.78, -1.05],
+        "lens": 36
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "shrug",
+          "poses": [
+            { "at": 0.0, "pose": "hand-on-hip" },
+            { "at": 0.9, "pose": "shrug" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "one-up", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "dust", "count": 28 }],
+      "sfx": []
+    },
+    {
+      "id": "s16",
+      "beat": "P6 Origen · Selva",
+      "t0": 38.8,
+      "t1": 41.2,
+      "set": "ancientTree",
+      "lighting": "exterior-sunset",
+      "transitionIn": "whipPan",
+      "narration": "Dicen que viene de cuando",
+      "camera": {
+        "move": "craneDown",
+        "from": [1.8, 3.8, 6.8],
+        "to": [0.8, 2.4, 5.6],
+        "lookAt": [0.25, 0.55, 0.05],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "ancestro",
+          "pos": [1.05, 0.24, 0.05],
+          "facing": 1,
+          "rotZ": 1.52,
+          "pose": "sleep-float",
+          "faces": [{ "at": 0.0, "face": "sleep", "brows": "flat", "mouth": "line" }]
+        }
+      ],
+      "fx": [
+        { "type": "godray" },
+        { "type": "leaves", "count": 62 }
+      ],
+      "sfx": [{ "at": 0.05, "type": "whoosh" }]
+    },
+    {
+      "id": "s17",
+      "beat": "P6 Origen · Rama alta",
+      "t0": 41.2,
+      "t1": 44.0,
+      "set": "ancientTree",
+      "lighting": "exterior-sunset",
+      "transitionIn": "cut",
+      "narration": "dormíamos arriba de árboles.",
+      "camera": {
+        "move": "arcLeft",
+        "from": [1.2, 2.25, 5.8],
+        "to": [0.1, 1.95, 5.1],
+        "lookAt": [0.25, 0.55, 0.05],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "ancestro",
+          "pos": [1.05, 0.24, 0.05],
+          "facing": 1,
+          "rotZ": 1.52,
+          "pose": "sleep-float",
+          "faces": [{ "at": 0.0, "face": "sleep", "brows": "flat", "mouth": "smirk" }]
+        }
+      ],
+      "fx": [
+        { "type": "godray" },
+        { "type": "leaves", "count": 68 }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s18",
+      "beat": "P7 Causas · Resbalón",
+      "t0": 44.0,
+      "t1": 46.8,
+      "set": "ancientTree",
+      "lighting": "exterior-sunset",
+      "transitionIn": "followObject",
+      "narration": "Ese brinco te hacía agarrar la rama.",
+      "camera": {
+        "move": "handheld",
+        "handheldAmp": 0.03,
+        "followActor": "ancestro",
+        "from": [0.85, 2.15, 5.8],
+        "to": [0.35, 1.85, 5.2],
+        "lookAt": [0.35, 0.72, 0.05],
+        "lens": 34
+      },
+      "actors": [
+        {
+          "id": "ancestro",
+          "pos": [0.55, 0.12, 0.05],
+          "moveTo": [0.18, 0.02, 0.05],
+          "jumpArc": 0.36,
+          "facing": 1,
+          "rotZ": 0.65,
+          "rotZTo": 0.0,
+          "pose": "crawl",
+          "poses": [
+            { "at": 0.0, "pose": "panic-run" },
+            { "at": 1.1, "pose": "crawl" }
+          ],
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "open-shout", "extras": ["sweat-drop"] },
+            { "at": 1.2, "face": "happy", "brows": "raised", "mouth": "grin-teeth" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "godray" },
+        { "type": "leaves", "count": 72 },
+        { "type": "impact-lines", "at": 0.55, "duration": 0.38, "scale": 1.35, "pos": [0.3, 1.05, 0.35] }
+      ],
+      "sfx": [{ "at": 0.55, "type": "pop" }]
+    },
+    {
+      "id": "s19",
+      "beat": "P7 Causas · Café",
+      "t0": 46.8,
+      "t1": 49.2,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "whipPan",
+      "narration": "Hoy pasa más si tomas café,",
+      "camera": {
+        "move": "pushIn",
+        "from": [1.35, 2.05, 3.65],
+        "to": [1.05, 1.85, 3.15],
+        "lookAt": [0.45, 1.35, -1.45],
+        "lens": 38
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "lean-on-object",
+          "faces": [
+            { "at": 0.0, "face": "side", "brows": "one-up", "mouth": "line" }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "smoke", "count": 32, "pos": [0.98, 1.02, -1.78] }
+      ],
+      "sfx": [{ "at": 0.1, "type": "whoosh" }]
+    },
+    {
+      "id": "s20",
+      "beat": "P7 Causas · Estrés",
+      "t0": 49.2,
+      "t1": 51.5,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "tienes estrés…",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.72, 2.15, 3.95],
+        "to": [0.48, 2.05, 3.55],
+        "lookAt": [0.18, 1.55, -1.25],
+        "lens": 38
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.35, 0.87, -1.05],
+          "facing": 1,
+          "pose": "facepalm",
+          "faces": [
+            { "at": 0.0, "face": "squint", "brows": "worried", "mouth": "grimace", "extras": ["stress-lines", "sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [
+        { "type": "smoke", "count": 26, "pos": [0.98, 1.02, -1.78] }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "s21",
+      "beat": "P7 Causas · Celular",
+      "t0": 51.5,
+      "t1": 54.0,
+      "set": "sleepBedroom",
+      "lighting": "phone-glow-night",
+      "transitionIn": "flashCut",
+      "narration": "o ves el celular de noche.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.32, 2.12, 3.95],
+        "to": [0.05, 2.08, 3.45],
+        "lookAt": [-0.32, 1.72, -1.05],
+        "lens": 38
+      },
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "hold-lantern",
+          "heldProp": "phone",
+          "faces": [
+            { "at": 0.0, "face": "wide", "brows": "worried", "mouth": "line", "extras": ["sweat-drop"] }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 28 }],
+      "sfx": [{ "at": 0.1, "type": "pop" }]
+    },
+    {
+      "id": "s22",
+      "beat": "P8 Remate · Gracias",
+      "t0": 54.0,
+      "t1": 55.7,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "dissolve",
+      "narration": "Tu cuerpo solo intenta cuidarte.",
+      "camera": {
+        "move": "pushIn",
+        "from": [0.22, 2.18, 4.15],
+        "to": [0.02, 2.12, 3.75],
+        "lookAt": [-0.28, 1.78, -1.08],
+        "lens": 36
+      },
+      "props": [
+        { "name": "bedside_phone", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "wave",
+          "faces": [
+            { "at": 0.0, "face": "happy", "brows": "raised", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 32 }],
+      "sfx": []
+    },
+    {
+      "id": "s23",
+      "beat": "P8 Pregunta · ¿Sí o No?",
+      "t0": 55.7,
+      "t1": 57.4,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "¿A ti te ha pasado esta semana…",
+      "camera": {
+        "move": "pushIn",
+        "from": [-0.08, 2.38, 4.65],
+        "to": [-0.18, 2.32, 4.25],
+        "lookAt": [-0.32, 2.08, -1.0],
+        "lens": 34
+      },
+      "props": [
+        { "name": "bedside_phone", "visible": true },
+        { "name": "question_badge", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "point",
+          "faces": [
+            { "at": 0.0, "face": "dot", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 34 }],
+      "sfx": []
+    },
+    {
+      "id": "s24",
+      "beat": "P8 Cierre · Luna",
+      "t0": 57.4,
+      "t1": 59.0,
+      "set": "sleepBedroom",
+      "lighting": "dream-night-blue",
+      "transitionIn": "cut",
+      "narration": "sí o no?",
+      "camera": {
+        "move": "revealPullback",
+        "from": [-0.12, 2.38, 4.45],
+        "to": [0.15, 2.65, 5.25],
+        "lookAt": [-0.32, 2.08, -1.05],
+        "lens": 34
+      },
+      "props": [
+        { "name": "bedside_phone", "visible": true },
+        { "name": "question_badge", "visible": true }
+      ],
+      "actors": [
+        {
+          "id": "dormilon",
+          "pos": [-0.45, 0.87, -1.05],
+          "facing": 1,
+          "pose": "shrug",
+          "faces": [
+            { "at": 0.0, "face": "smug", "brows": "one-up", "mouth": "smirk" }
+          ]
+        }
+      ],
+      "fx": [{ "type": "sparkles", "count": 38 }],
+      "sfx": []
+    }
+  ]
+}
